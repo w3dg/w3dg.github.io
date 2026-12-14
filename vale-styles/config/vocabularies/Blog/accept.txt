@@ -96,3 +96,4 @@ zsh
 (?i)Steph
 (?i)Ango
 (?i)groq
+(?i)substack

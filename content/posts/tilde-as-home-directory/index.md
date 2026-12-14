@@ -15,7 +15,7 @@ Well, that's certainly not the case anymore. `Home` is a separate key and `~` is
 
 When vim was created, it was designed to be used on a terminal. The terminal that was used was the ADM-3A. The keyboard they used was still QWERTY, but some of the other keys were different. Take a look at the keyboard below.
 
-![ADM-3A Keyboard](./keyboard-layout.jpg "From Unix Stack Exchange https://unix.stackexchange.com/a/34198")
+![ADM-3A Keyboard](./keyboard-layout.webp "From Unix Stack Exchange https://unix.stackexchange.com/a/34198")
 
 Here is a schematic of the keyboard.
 

@@ -185,7 +185,7 @@ Here's a gif for the demo:
 
 ![Demo of my script for conventional commits making an initial git commit](./gcz-demo.gif)
 
-![Details of the commit message for the initial commit which is now formatted as per conventional commit.](./gcz-screenshot.png)
+![Details of the commit message for the initial commit which is now formatted as per conventional commit.](./gcz-screenshot.webp)
 
 ## References
 

@@ -106,7 +106,7 @@ diff sequential.go main.go
 
 If that is hard to understand from the diff syntax for patching, here is a better visual explanation with `delta`:
 
-![Diff in Delta showing differences from previous sequential code to code using Go routines](./diff.png)
+![Diff in Delta showing differences from previous sequential code to code using Go routines](./diff.webp)
 
 I am really not kidding when I said it took me under 10 minutes to write a concurrent version of the program. I swapped out the single file path for a slice of file paths that would be read from command line arguments, added a `sync.WaitGroup` to wait for all goroutines to finish, and then used a goroutine for each file to process it. The `processFile` function is the same as the previous code, but now it is called in parallel for each file.
 

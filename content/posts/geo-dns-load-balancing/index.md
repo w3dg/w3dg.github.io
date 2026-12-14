@@ -32,7 +32,7 @@ Normally when I ping Google, I get a response somewhere close to me, like Chenna
 142.250.206.14
 ```
 
-![](./DNS-Chennai.png "Ping Response normally resolves to 142.250.206.14")
+![](./DNS-Chennai.webp "Ping Response normally resolves to 142.250.206.14")
 
 You can see the IP address is from Chennai, India. I used [Shodan.io](https://www.shodan.io/) to check the IP address. Here are the details about the [Chennai Google Server](https://www.shodan.io/host/142.250.206.14) on Shodan.
 
@@ -43,7 +43,7 @@ When I used a VPN to set my location to Tokyo, I got a different IP address. The
 142.250.199.110
 ```
 
-![](./DNS-Tokyo.png "Ping Response with VPN set to Tokyo resolves to 142.250.199.110")
+![](./DNS-Tokyo.webp "Ping Response with VPN set to Tokyo resolves to 142.250.199.110")
 
 This is an IP address in Tokyo, again as per [Shodan](https://www.shodan.io/host/142.250.199.110)
 
