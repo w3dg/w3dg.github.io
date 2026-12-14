@@ -1,7 +1,7 @@
 +++
 date = '2025-09-04T12:55:42+05:30'
 draft = false
-title = 'CV'
+title = 'Résumé'
 +++
 
 ## Experience

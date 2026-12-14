@@ -31,13 +31,18 @@
  weight = 40
 
  [[main]]
-   name = "Resume"
+   name = "Résumé"
    pageRef = "cv"
    weight = 60
 
 [[main]]
  name = "Reading"
  pageRef = "reading"
+ weight = 110
+
+ [[main]]
+ name = "Colophon"
+ pageRef = "colophon"
  weight = 120
 
 # [[main]]
