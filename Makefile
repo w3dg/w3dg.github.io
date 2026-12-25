@@ -39,6 +39,9 @@ webp:
 			&& fd -e md . content -X sed -i "s|$$(basename "$$f")|$$(basename "$$out")|g"; \
 	done
 
+ts:
+	date --rfc-3339 seconds | sed -e 's/ /T/'
+
 help:
 	@echo "make serve           - Run the local hugo server in draft mode"
 	@echo "make content         - Create a new content file"
@@ -48,4 +51,5 @@ help:
 	@echo "make lint-full       - Run Vale with defined settings for linting in all dirs"
 	@echo "make lint f=file.md  - Run Vale with defined settings for linting the file specfied"
 	@echo "make webp            - Convert jpg/png in content/ to webp (optional q=80), deleting originals and updating markdown refs"
+	@echo "make ts              - Emit current timestamp in the format Hugo expects in frontmatter"
 	@echo "make help            - Display this help message"
