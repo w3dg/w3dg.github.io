@@ -72,7 +72,7 @@ these on the internet, here\'s an example from YouTube comments.
 
 In my [Hackernews Client](https://nextjs-hn-feed.vercel.app/top) which was made to learn how to use Next.js, inspired by the [example](https://github.com/solidjs/solid-hackernews) that SolidJS provides, I had to implement this recursive comments view. And I did it using recursion.
 
-```json
+```
 [{
   id: 40689776,
   level: 0,

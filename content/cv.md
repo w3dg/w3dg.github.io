@@ -1,5 +1,6 @@
 +++
 date = '2025-09-04T12:55:42+05:30'
+lastmod = '2026-11-01T12:55:42+05:30'
 draft = false
 title = 'Résumé'
 +++
@@ -35,5 +36,5 @@ B.Tech in Computer Science and Engineering  _June 2026_
 
 ## Projects
 
-See my [works](/work) page and [GitHub](https://GitHub.com/w3dg) for list of projects.
+See my [GitHub](https://GitHub.com/w3dg) for list of projects.
 

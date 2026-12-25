@@ -21,7 +21,8 @@ What I now look for, is the end-to-end process of writing to publishing to be as
 **Typography**: Fonts that you see currently are - 
 
 - <span style="font-family: var(--heading);">[Sora](https://fonts.google.com/specimen/Sora), for headings</span>
-- [Open Sans](https://fonts.google.com/specimen/Open+Sans), for body text
+- <span style="font-family: var(--sans);">[Lato](https://fonts.google.com/specimen/Lato), for body text in sans-serif style</span>
+- <span style="font-family: var(--serif);">[Lora](https://fonts.google.com/specimen/Lora), for body text in serif style</span>
 - <span style="font-family: var(--mono);">[Open Mono](https://openmono.com/), for monospaced text</span>
 
 ## Tools
