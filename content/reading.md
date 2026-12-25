@@ -8,13 +8,16 @@ summary = "Collection of Articles I recommend"
 
 > Blogroll _[(What is a blogroll?)](https://www.thoughtco.com/what-is-blogroll-3476580)_
 
-- Jim Nielsen's Blog - https://blog.jim-nielsen.com/
-- Matklad - https://matklad.github.io/
-- Register Spill - https://registerspill.thorstenball.com/
-- Sean Goedecke - https://seangoedecke.com/
-- Steph Ango - https://stephango.com/
-- Terrible Software - https://terriblesoftware.org/
-- Sophie Alpert - http://sophiebits.com/
+- Jim Nielsen's Blog - https://blog.jim-nielsen.com
+- Matklad - https://matklad.github.io
+- Register Spill - https://registerspill.thorstenball.com
+- Sean Goedecke - https://seangoedecke.com
+- Steph Ango - https://stephango.com
+- Terrible Software - https://terriblesoftware.org
+- Sophie Alpert - https://sophiebits.com
+- Abhinav Sarkar - https://abhinavsarkar.net
+- Lee Robinson - https://leerob.com
+- Phil Eaton - https://eatonphil.com/
 
 > I frequently lurk on [HackerNews](https://news.ycombinator.com) and [Lobste.rs](https://lobste.rs)
 
@@ -25,3 +28,7 @@ summary = "Collection of Articles I recommend"
 1. [Kafka](https://notes.stephenholiday.com/Kafka.pdf) - Distributed messaging system, technically for log processing but anyway.
 1. [Zookeeper](https://github.com/papers-we-love/papers-we-love/blob/main/distributed_systems/zookeeper-wait-free-coordination-for-internet-scale-systems.pdf) - Wait free coordination service for other distributed systems.
 1. [Bluesky and the AT Protocol](https://arxiv.org/abs/2402.03239) - Own your data.
+
+> Friends / Acquaintances
+
+- Anniruddha Mukherjee - https://www.annimukh.in/

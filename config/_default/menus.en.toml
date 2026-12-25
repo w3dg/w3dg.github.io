@@ -15,10 +15,10 @@
  pageRef = "/"
  weight = 10
 
- [[main]]
-  name = "Blog"
-  pageRef = "posts"
-  weight = 20
+[[main]]
+ name = "Blog"
+ pageRef = "posts"
+ weight = 20
 
 [[main]]
  name = "Now"
@@ -30,61 +30,50 @@
  pageRef = "contact"
  weight = 40
 
- [[main]]
-   name = "Résumé"
-   pageRef = "cv"
-   weight = 60
+[[main]]
+ name = "Résumé"
+ pageRef = "cv"
+ weight = 60
 
 [[main]]
  name = "Reading"
  pageRef = "reading"
- weight = 110
+ weight = 80
 
- [[main]]
- name = "Colophon"
- pageRef = "colophon"
+[[main]]
+ name = "More"
  weight = 120
 
-# [[main]]
-#  name = "example sub-menu 1"
-#  parent = "Blog"
-#  pageRef = "sub"
-#  weight = 20
+ [[main]]
+  name = "Colophon"
+  parent = "More"
+  pageRef = "colophon"
+  weight = 10
 
+ [[main]]
+  name = "Advent of Code"
+  parent = "More"
+  pageRef = "tags/advent-of-code"
+  weight = 20
 
-# [[subnavigation]]
-#  name = "An interesting topic"
-#  pageRef = "tags/llms"
-#  weight = 10
+ [[main]]
+  name = "Beliefs"
+  parent = "More"
+  pageRef = "beliefs"
+  weight = 30
 
-#[[subnavigation]]
-#  name = "My Awesome Category"
-#  pre = "github"
-#  pageRef = "categories/awesome"
-#  weight = 20
-
-#[[main]]
-#  name = "Categories"
-#  pageRef = "categories"
-#  weight = 20
-
-#[[main]]
-#  name = "Tags"
-#  pageRef = "tags"
-#  weight = 30
-
+ [[main]]
+  name = "Guides"
+  parent = "More"
+  pageRef = "tags/guide"
+  weight = 40
 
 # -- Footer Menu --
 # The footer menu is displayed at the bottom of the page, just before
 # the copyright notice. Configure as per the main menu above.
-
 
 [[footer]]
   name = "Posts by Tags"
   pageRef = "tags"
   weight = 10
 
-# [[footer]]
-#   name = "Categories"
-#   pageRef = "categories"
-#   weight = 20
