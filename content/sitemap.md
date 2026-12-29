@@ -11,6 +11,7 @@ title = 'Sitemap'
 - [Reading](/reading)
 - [Colophon](/colophon)
 - [Beliefs](/beliefs)
+- [Week notes](/week-notes)
 - [Sitemap](/sitemap)
 - [Sitemap.xml](/sitemap.xml)
 - [RSS Feed](/index.xml)
