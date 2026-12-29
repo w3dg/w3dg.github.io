@@ -11,62 +11,68 @@
 # ordered by weight from lowest to highest.
 
 [[main]]
- name = "Home"
- pageRef = "/"
- weight = 10
-
-[[main]]
- name = "Blog"
- pageRef = "posts"
- weight = 20
-
-[[main]]
- name = "Now"
- pageRef = "now"
- weight = 30
-
-[[main]]
- name = "Contact"
- pageRef = "contact"
- weight = 40
-
-[[main]]
- name = "Résumé"
- pageRef = "cv"
- weight = 60
-
-[[main]]
- name = "Reading"
- pageRef = "reading"
- weight = 80
-
-[[main]]
- name = "More"
- weight = 120
-
- [[main]]
-  name = "Colophon"
-  parent = "More"
-  pageRef = "colophon"
+  name = "Home"
+  pageRef = "/"
   weight = 10
 
- [[main]]
-  name = "Advent of Code"
-  parent = "More"
-  pageRef = "tags/advent-of-code"
+[[main]]
+  name = "Blog"
+  pageRef = "posts"
   weight = 20
 
- [[main]]
-  name = "Beliefs"
-  parent = "More"
-  pageRef = "beliefs"
+[[main]]
+  name = "Now"
+  pageRef = "now"
   weight = 30
 
- [[main]]
-  name = "Guides"
-  parent = "More"
-  pageRef = "tags/guide"
+[[main]]
+  name = "Contact"
+  pageRef = "contact"
   weight = 40
+
+[[main]]
+  name = "Résumé"
+  pageRef = "cv"
+  weight = 60
+
+[[main]]
+  name = "Reading"
+  pageRef = "reading"
+  weight = 80
+
+[[main]]
+  name = "More"
+  weight = 120
+
+  [[main]]
+    name = "Colophon"
+    parent = "More"
+    pageRef = "colophon"
+    weight = 10
+
+  [[main]]
+    name = "Week Notes"
+    parent = "More"
+    pageRef = "week-notes"
+    weight = 20
+
+  [[main]]
+    name = "Beliefs"
+    parent = "More"
+    pageRef = "beliefs"
+    weight = 30
+
+  [[main]]
+    name = "Advent of Code"
+    parent = "More"
+    pageRef = "tags/advent-of-code"
+    weight = 40
+
+  [[main]]
+    name = "Guides"
+    parent = "More"
+    pageRef = "tags/guide"
+    weight = 50
 
 # -- Footer Menu --
 # The footer menu is displayed at the bottom of the page, just before
