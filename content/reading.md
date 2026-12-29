@@ -18,6 +18,7 @@ summary = "Collection of Articles I recommend"
 - Abhinav Sarkar - https://abhinavsarkar.net
 - Lee Robinson - https://leerob.com
 - Phil Eaton - https://eatonphil.com/
+- Sumit - https://sumit.ml/
 
 > I frequently lurk on [HackerNews](https://news.ycombinator.com) and [Lobste.rs](https://lobste.rs)
 

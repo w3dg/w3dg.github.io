@@ -1,6 +1,6 @@
 +++
 date = '2026-12-13T21:53:07+05:30'
-title = 'Aoc 2026 Day2 - Fulminating Farmland'
+title = 'Aoc 2026 Day 2 - Fulminating Farmland'
 tags = ['advent of code']
 +++
 

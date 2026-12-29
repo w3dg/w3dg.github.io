@@ -55,6 +55,8 @@ Coming to the interesting `lint` step above, I am using [Vale](https://docs.vale
 
 I try to convert all images that I use on the site into the `webp` format before checking them into Git / serving them up. I am using [ImageMagick](https://imagemagick.org/) locally to do this. 
 
+I have also included the step to remove all GPS / Camera metadata from the images using [Exiftool](https://exiftool.org/).
+
 ## Dev tools
 
 **Editor**: For most things personally, as well as this blog, I am using [Zed](https://zed.dev). It has been long since I have opened VSCode for anything. 
