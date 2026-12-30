@@ -10,16 +10,15 @@ title = "Debopam Gupta"
   rtl = false
   # Value should be in the pattern of the values from the constants defined in Go's time package - https://pkg.go.dev/time#pkg-constants
   dateFormat = "Mon, 02 Jan 2006 15:04 MST"
-  # logo = "img/logo.png"
-  # secondaryLogo = "img/secondary-logo.png"
-  # description = "My awesome website"
+  logo = "img/optical-disk-logo.webp"
+  secondaryLogo = "img/optical-disk-logo.webp"
+  description = "Personal Website of Debopam Gupta"
   # copyright = "Copy, _right?_ :thinking_face:"
 
 [params.author]
   name = "Debopam Gupta"
   email = "w3dg@duck.com"
-  # image = "img/pfp.png" # breaks the theme
-  image = "https://github.com/w3dg.png"
+  image = "img/pfp.webp"
   imageQuality = 96
   headline = "Software Engineer"
   bio = "Another tinkerer." # displayed in article footers
