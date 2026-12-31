@@ -97,3 +97,4 @@ zsh
 (?i)Ango
 (?i)groq
 (?i)substack
+(?i)malloc

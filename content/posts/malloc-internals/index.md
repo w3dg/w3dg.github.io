@@ -43,9 +43,9 @@ Yes, there is extra bookkeeping! What `malloc` actually stores on the heap is la
 
 What is this `header_t`? 
 
-Anything `_t` is used conventionally to denote that its a custom *type* of something. Here, it is the strucct type of a custom header struct, that malloc uses to store its bookkeeping values.
+Anything `_t` is used conventionally to denote that its a custom *type* of something. Here, it is the struct type of a custom header struct, that malloc uses to store its bookkeeping values.
 
-Cruciallly, what it stores is the `size` that is passed to `malloc` to allocate. That way, `free` has a way to calculate how many bytes to be freed.
+Crucially, what it stores is the `size` that is passed to `malloc` to allocate. That way, `free` has a way to calculate how many bytes to be freed.
 
 ## But...
 
@@ -59,7 +59,7 @@ That is where **pointer arithmetic** comes into play.
 
 And by anything, I mean anything in terms of variables and memory.
 
-For eg. this code is completely valid -
+For e.g. this code is completely valid -
 
 ```c
 #include <stdio.h>
@@ -136,7 +136,7 @@ We cast the pointer into the type of `header_t`. Thus, we will now go back the f
 
 `free` now can work out the total memory it needs to mark as free / give it up to the kernel. See footnotes [^1] [^2] for details on allocator techniques.
 
-> One more takeaway is that everytime something is `malloc`'d, we end up using a little bit extra memory than what we are allocating.
+> One more takeaway is that every time something is `malloc`'d, we end up using a little bit extra memory than what we are allocating.
 
 ---
 
